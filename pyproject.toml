@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-osr"
+version = "0.1.0"
+description = "Training and evaluation code for the deep-osr-v1 streaming motion student"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "The deep-osr project" }]
+dependencies = [
+    "torch>=2.3",
+    "numpy",
+    "scipy",
+    "pyyaml",
+    "safetensors",
+    "pillow",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["deep_osr*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

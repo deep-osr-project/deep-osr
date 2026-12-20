@@ -1,0 +1,60 @@
+"""Model components for deep-osr-v1."""
+from .encoders import (
+    DINOV2_COMMIT,
+    DINOV2_REPOSITORY,
+    DINOV2_WEIGHTS_URL,
+    SceneEncoder,
+    build_dinov2_vits14,
+    configure_person_encoder,
+    person_features,
+    pooled_grid,
+    scene_features,
+)
+from .state import StreamingStudent
+from .student import (
+    FEATURE_DIM,
+    TemporalHead,
+    decode_raw,
+    facing_soft_target,
+    geodesic,
+    rotary,
+    rotation_6d,
+)
+from .weights import (
+    DEFAULT_STUDENT_KWARGS,
+    DeepOSRModel,
+    build_person_encoder_for_release,
+    load_input_normalization,
+    load_released_model,
+    load_released_weights,
+    normalize_features,
+    student_kwargs_from_model_config,
+)
+
+__all__ = [
+    "DINOV2_COMMIT",
+    "DINOV2_REPOSITORY",
+    "DINOV2_WEIGHTS_URL",
+    "DEFAULT_STUDENT_KWARGS",
+    "DeepOSRModel",
+    "FEATURE_DIM",
+    "SceneEncoder",
+    "StreamingStudent",
+    "TemporalHead",
+    "build_dinov2_vits14",
+    "build_person_encoder_for_release",
+    "configure_person_encoder",
+    "decode_raw",
+    "facing_soft_target",
+    "geodesic",
+    "load_input_normalization",
+    "load_released_model",
+    "load_released_weights",
+    "normalize_features",
+    "person_features",
+    "pooled_grid",
+    "rotary",
+    "rotation_6d",
+    "scene_features",
+    "student_kwargs_from_model_config",
+]

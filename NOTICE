@@ -1,0 +1,22 @@
+deep-osr training code
+Copyright 2026 The deep-osr project
+
+This repository contains original training and evaluation code for the
+deep-osr-v1 streaming motion model, distributed under the Apache License,
+Version 2.0.
+
+Third-party software
+--------------------
+The person and scene encoders use DINOv2 (ViT-S/14) from
+https://github.com/facebookresearch/dinov2, pinned to commit
+7764ea0f912e53c92e82eb78a2a1631e92725fc8. DINOv2 is licensed under the
+Apache License, Version 2.0. The official pretrained weights are downloaded
+from the DINOv2 project when needed; they are not bundled in this repository.
+
+Model weights
+-------------
+The released deep-osr-v1 model weights are licensed under
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0). They inherit non-commercial terms from the BEDLAM2
+dataset and SMPL-X model licence used during training. The released weights
+are NOT covered by the Apache-2.0 licence of this code repository.
